@@ -81,14 +81,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Barog Times Hotel | Valley View Hotel in Barog, Himachal Pradesh" },
+      {
+        name: "description",
+        content:
+          "Experience a comfortable mountain stay at Barog Times on Old Kalka-Shimla Highway in Barog, Solan. Enjoy scenic valley views, comfortable rooms, an on-site restaurant, parking, and warm hospitality.",
+      },
+      { name: "author", content: "Barog Times" },
+      { property: "og:title", content: "Barog Times | A comfortable stay in Barog" },
+      {
+        property: "og:description",
+        content:
+          "A warm mountain retreat with valley views, comfortable rooms, and welcoming hospitality in Barog, Himachal Pradesh.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -96,6 +103,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
